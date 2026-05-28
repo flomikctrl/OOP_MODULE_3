@@ -1,0 +1,14 @@
+C:\Users\itulu\Documents\OOP_Module3\bin\Debug\net9.0\OOP_Module3.exe
+C:\Users\itulu\Documents\OOP_Module3\bin\Debug\net9.0\OOP_Module3.deps.json
+C:\Users\itulu\Documents\OOP_Module3\bin\Debug\net9.0\OOP_Module3.runtimeconfig.json
+C:\Users\itulu\Documents\OOP_Module3\bin\Debug\net9.0\OOP_Module3.dll
+C:\Users\itulu\Documents\OOP_Module3\bin\Debug\net9.0\OOP_Module3.pdb
+C:\Users\itulu\Documents\OOP_Module3\obj\Debug\net9.0\OOP_Module3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\itulu\Documents\OOP_Module3\obj\Debug\net9.0\OOP_Module3.AssemblyInfoInputs.cache
+C:\Users\itulu\Documents\OOP_Module3\obj\Debug\net9.0\OOP_Module3.AssemblyInfo.cs
+C:\Users\itulu\Documents\OOP_Module3\obj\Debug\net9.0\OOP_Module3.csproj.CoreCompileInputs.cache
+C:\Users\itulu\Documents\OOP_Module3\obj\Debug\net9.0\OOP_Module3.dll
+C:\Users\itulu\Documents\OOP_Module3\obj\Debug\net9.0\refint\OOP_Module3.dll
+C:\Users\itulu\Documents\OOP_Module3\obj\Debug\net9.0\OOP_Module3.pdb
+C:\Users\itulu\Documents\OOP_Module3\obj\Debug\net9.0\OOP_Module3.genruntimeconfig.cache
+C:\Users\itulu\Documents\OOP_Module3\obj\Debug\net9.0\ref\OOP_Module3.dll
