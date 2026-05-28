@@ -19,6 +19,22 @@ namespace OOP_Module3
             {
                 Console.WriteLine(BookAnalyzer.GetBookDescription(book));
             }
+
+            Console.WriteLine();
+
+            Appliance[] appliances = new Appliance[]
+            {
+                new Appliance("Ноутбук", "Китай", 50000),
+                new Appliance("Ноутбук", "Германия", 70000),
+                new Appliance("Планшет", "Корея", 30000),
+                new Appliance("Холодильник", "Россия", 40000),
+                null
+            };
+
+            foreach (var appliance in appliances)
+            {
+                Console.WriteLine(ApplianceAnalyzer.CalculateDiscount(appliance));
+            }
         }
     }
 }
