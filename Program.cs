@@ -35,6 +35,22 @@ namespace OOP_Module3
             {
                 Console.WriteLine(ApplianceAnalyzer.CalculateDiscount(appliance));
             }
+
+            Console.WriteLine();
+
+            (string, string)[] schedules = new (string, string)[]
+            {
+                ("Воскресенье", "солнечно"),
+                ("Воскресенье", "облачно"),
+                ("Понедельник", "дождь"),
+                ("Вторник", "снег"),
+                ("Среда", "ясно")
+            };
+
+            foreach (var schedule in schedules)
+            {
+                Console.WriteLine(ScheduleAnalyzer.RecommendAction(schedule));
+            }
         }
     }
 }
