@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 
 namespace OOP_Module3
 {
@@ -50,6 +51,22 @@ namespace OOP_Module3
             foreach (var schedule in schedules)
             {
                 Console.WriteLine(ScheduleAnalyzer.RecommendAction(schedule));
+            }
+
+            Console.WriteLine();
+
+            List<List<int>> testLists = new List<List<int>>
+            {
+                new List<int> { 1, 2, 3, 4, 5 },
+                new List<int> { 1, 10, 20 },
+                new List<int> { 1, 2, 3, 4, 5, 6, 7, 8, 9 },
+                new List<int> { 100, 200, 300, 400 },
+                new List<int> { }
+            };
+
+            foreach (var list in testLists)
+            {
+                Console.WriteLine(ListAnalyzer.AnalyzeList(list));
             }
         }
     }
